@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CC2 Control</string>
+    <string name="shortcut_settings">App settings</string>
+    <string name="offline_title">Can\'t reach the printer</string>
+    <string name="retry">Retry</string>
+    <string name="settings">Settings</string>
+    <string name="close">Close</string>
+</resources>

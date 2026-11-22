@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Long-press the launcher icon -> "App settings", even if the in-app gear is hidden. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="settings"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_settings">
+        <intent
+            android:action="com.bugabooman.cc2control.SETTINGS"
+            android:targetPackage="com.bugabooman.cc2control"
+            android:targetClass="com.bugabooman.cc2control.MainActivity" />
+    </shortcut>
+</shortcuts>

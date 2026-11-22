@@ -1,0 +1,20 @@
+<resources>
+    <color name="cc2_bg">#031622</color>
+    <color name="cc2_accent">#00D3ED</color>
+    <color name="cc2_text">#E6F4F8</color>
+    <color name="cc2_muted">#8FA9B5</color>
+
+    <style name="Theme.CC2" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/cc2_bg</item>
+        <item name="colorPrimaryDark">@color/cc2_bg</item>
+        <item name="colorAccent">@color/cc2_accent</item>
+        <item name="android:windowBackground">@color/cc2_bg</item>
+        <item name="android:statusBarColor">@color/cc2_bg</item>
+        <item name="android:navigationBarColor">@color/cc2_bg</item>
+        <item name="alertDialogTheme">@style/Theme.CC2.Dialog</item>
+    </style>
+
+    <style name="Theme.CC2.Dialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="colorAccent">@color/cc2_accent</item>
+    </style>
+</resources>
