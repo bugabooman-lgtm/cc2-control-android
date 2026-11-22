@@ -466,6 +466,10 @@ class MainActivity : AppCompatActivity() {
         val fullscreen = v.findViewById<CheckBox>(R.id.fullscreen)
         val showGear = v.findViewById<CheckBox>(R.id.show_gear)
 
+        val appVersion = packageManager.getPackageInfo(packageName, 0).versionName
+        v.findViewById<TextView>(R.id.about).text =
+            "CC2 Control $appVersion\nBuilt for CC2 Community Firmware 4.4.4 · Control Center 1.2.29"
+
         addressField.setText(address)
         awake.isChecked = prefs.getBoolean(KEY_AWAKE, true)
         fullscreen.isChecked = prefs.getBoolean(KEY_FULLSCREEN, false)

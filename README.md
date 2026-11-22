@@ -3,6 +3,19 @@
 A full-screen Android wrapper for the Elegoo Centauri Carbon 2 Community Firmware's
 web control center (`http://<printer-ip>:8081`).
 
+## Compatibility
+
+Built and tested against **CC2 Community Firmware 4.4.4** with **Control Center 1.2.29**.
+
+The app just shows whatever page the printer serves, so firmware and Control Center updates
+normally work without an app update. The parts that depend on how the page behaves today:
+
+- Control Center on port **8081** (changeable in the app settings)
+- Camera and snapshot pop-outs opening through `window.open`
+- Exports downloading through `blob:`/`data:` links with a `download` attribute
+
+If one of these stops working after a firmware update, start looking there.
+
 ## Install
 
 Open the latest release on this repo from the tablet, download `CC2-Control-1.0.N.apk`,
