@@ -5,7 +5,7 @@ web control center (`http://<printer-ip>:8081`).
 
 ## Compatibility
 
-Built and tested against **CC2 Community Firmware 4.4.4** with **Control Center 1.2.29**.
+Built against **CC2 Community Firmware 4.4.4** with **Control Center 1.2.29**; also confirmed working on **Control Center 1.2.30**.
 
 The app just shows whatever page the printer serves, so firmware and Control Center updates
 normally work without an app update. The parts that depend on how the page behaves today:
